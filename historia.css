@@ -1,0 +1,144 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: rgb(0, 0, 22);
+     cursor:crosshair;
+}
+
+.slider-container {
+    width: 600px; 
+    height: 400px;
+    overflow: hidden; 
+ 
+    border: 5px solid #fff;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.slider-container input {
+    display: none;
+}
+
+.slides {
+    width: 600%; 
+    height: 100%;
+    display: flex; 
+    transition: transform 0.5s ease-in-out; 
+}
+
+.slide {
+    width: calc(100% / 6); 
+    height: 100%;
+    text-align: center;
+    box-sizing: border-box;
+    padding: 20px;
+}
+
+.slide img {
+    max-width: 100%;
+    height: 100%;
+    margin-bottom: 10px;
+}
+
+#slide1:checked ~ .slides {
+    transform: translateX(0);
+}
+
+#slide2:checked ~ .slides {
+    transform: translateX(-16.6666%); 
+}
+
+#slide3:checked ~ .slides {
+    transform: translateX(-33.3333%); 
+}
+
+#slide4:checked ~ .slides {
+    transform: translateX(-50%);
+}
+
+#slide5:checked ~ .slides {
+    transform: translateX(-66.6666%);
+}
+
+#slide6:checked ~ .slides {
+    transform: translateX(-83.3333%);
+}
+
+
+.navigation-dots {
+  
+    position: absolute;
+    bottom: 80px; 
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    z-index: 10; 
+}
+
+.dot {
+    width: 12px;
+    height: 12px;
+    background: #ffffff99; 
+    border-radius: 50%;
+    
+    margin: 0 6px;
+    cursor: pointer;
+    border: 2px solid #fff;
+    transition: background 0.3s, transform 0.3s;
+}
+
+.dot:hover {
+    background: #fff;
+    transform: scale(1.1);
+     cursor:crosshair;
+}
+
+#slide1:checked ~ .navigation-dots .d1,
+#slide2:checked ~ .navigation-dots .d2,
+#slide3:checked ~ .navigation-dots .d3,
+#slide4:checked ~ .navigation-dots .d4,
+#slide5:checked ~ .navigation-dots .d5,
+#slide6:checked ~ .navigation-dots .d6 {
+    background: #333; 
+    border-color: #333;
+}
+
+a {
+    justify-content: right;
+    display: flex;
+    margin-bottom: 10px;
+    text-decoration: none;
+     cursor:crosshair;
+}
+
+
+.missao{
+    text-decoration: none;
+   margin-top: 280px;
+    width: 200px;
+    height: 50px;
+    background-color: blue;
+    color: white;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    border-radius: 10px;
+    font-weight: bold;
+   
+   
+    
+}
+
+.missao:hover{
+    transform: scale(1.1);
+     cursor:crosshair;
+}
+
+#missao:hover {
+    transform: translateY(-2px);
+      box-shadow: 0 6px 24px rgba(73, 208, 255, 0.4);
+}

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pixel Saga - fase 2</title>
+    <link rel="stylesheet" href="estilonavefase.css">
+</head>
+<body>
+    <div class="star-background1"></div>
+
+    <div id="game-container">
+             <a href="home.html">
+                <p><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px"
+                        style="background-color: white; border-radius: 100px;" fill="#1f1f1f">
+                        <path
+                            d="M240-200h120v-240h240v240h120v-360L480-740 240-560v360Zm-80 80v-480l320-240 320 240v480H520v-240h-80v240H160Zm320-350Z" />
+                    </svg></p>
+            </a>
+        
+        <div id="start-screen">
+            <a href="home.html">
+                <p><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px"
+                        style="background-color: white; border-radius: 100px;" fill="#1f1f1f">
+                        <path
+                            d="M240-200h120v-240h240v240h120v-360L480-740 240-560v360Zm-80 80v-480l320-240 320 240v480H520v-240h-80v240H160Zm320-350Z" />
+                    </svg></p>
+            </a>
+            <h1>Pixel Saga</h1>
+            <h2><u>Fase 2</u></h2>
+            <h3>Desvie dos asteroides!</h3>
+            <p>ATENÇÃO! os asteroides produzem uma força magnética extremamente poderosa, 
+            mesmo que a nave esteja um pouco distante do asteroide a nave poderá ser destruída,
+        não fique muito perto dos asteroides!</p>
+            <p>Use as setas (← →) para mover a nave.</p>
+          <img src="img/tutorialnavefase.gif" alt="">
+            <button id="start-button">JOGAR</button>
+        </div>
+        
+        <div id="player" class="hidden"></div> 
+
+        <div id="score-board" class="hidden"> 
+            Pontos: <span id="score">0</span>
+        </div>
+
+        <div id="game-message" class="hidden">
+            <h2 id="message-text"></h2>
+            
+            <span id="next-level-link" class="hidden">
+                <a href="fasex3.html"><div id="fase3"> Ir para a Próxima Missão!</div></a>
+            </span>
+            
+            <button id="restart-button">Jogar Novamente</button>
+        </div>
+    </div>
+
+    <script src="js/navejs.js"></script>
+</body>
+</html>

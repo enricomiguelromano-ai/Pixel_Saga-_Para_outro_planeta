@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pixel Saga - Fase 1</title>
+    <link rel="stylesheet" href="fasepulo.css">
+</head>
+
+<body>
+    <div class="game-screen start-screen active">
+        <h1>Pixel Saga</h1>
+        <h2>Fase 1</h2>
+        <h3>não seja atingido pelos carros para chegar até o Instituto de Astronomia! </h3>
+        <h4>Aperte qualquer botão para pular</h4>
+        <button id="startButton">Jogar</button>
+    </div>
+
+    <div class="game-board">
+        <div class="score">Tempo (s): <span id="scoreValue">0</span></div>
+
+        <img src="img/gifcar.gif" class="car" alt="carro">
+        <img src="img/playerjackgifs.gif" class="player" alt="player">
+    </div>
+    t
+    <div class="game-screen game-over-screen">
+        <h1>Game Over!</h1>
+        <p>Você foi atingido.</p>
+        <button id="replayButton">Recomeçar</button>
+    </div>
+
+    <div class="game-screen win-screen">
+        <img src="img/chegou.png" class="chegou" alt="">
+        <h1>🏆 PARABÉNS! VOCÊ PASSOU! 🏆</h1>
+        <p>Prepare-se para a próxima fase</p>
+        <a href="fasex2.html" id="nextPhaseButton">Próxima Fase</a>
+    </div>
+
+    <audio id="musicBg" src="sounds/musicaafundomoto.mp3" loop></audio>
+    <audio id="motoBg" src="sounds/motosom.mp3" loop></audio>
+    <audio id="soundJump" src="sounds/pulo.mp3"></audio>
+    <audio id="soundClick" src="sounds/selectsong.mp3"></audio>
+    <audio id="soundCrash" src="sounds/explosion.mp3"></audio>
+    <audio id="soundWin" src="sounds/winsong.mp3"></audio>
+
+
+
+    <script src="js/fasepulo.js"></script>
+</body>
+
+</html>

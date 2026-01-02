@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pixel Saga - fase bônus</title>
+    <link rel="stylesheet" href="styleasteroide.css">
+</head>
+<body>
+
+    <div class="star-background4"></div>
+    <div id="game-container">
+        <div id="start-screen" class="game-screen active">
+            <h1>Fase Bonus!</h1>
+            <p>Destrua o máximo de asteroides que puder em 30 segundos!</p>
+            <p>Para destruir os asteroides clique com o mouse</p>
+            <button id="start-button">Começar Jogo</button>
+        </div>
+
+        <div id="game-screen" class="game-screen">
+            <div id="info-bar">
+                <span id="score">Pontos: 0</span>
+                <span id="timer">Tempo: 30s</span>
+            </div>
+            <div id="asteroids-area">
+            </div>
+        </div>
+
+        <div id="end-screen" class="game-screen">
+            <h2>Fim de Jogo!</h2>
+            <p>Você destruiu <span id="final-score">0</span> asteroides!</p>
+            <button id="restart-button">Jogar Novamente</button>
+                        <a href="agradecimentos.html" id="agradecimentos-link"><div id="agradecimentos">Agradecimentos</div></a> 
+        </div>
+    </div>
+
+    <script src="js/asteroides.js"></script>
+</body>
+</html>

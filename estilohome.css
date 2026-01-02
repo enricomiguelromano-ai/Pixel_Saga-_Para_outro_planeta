@@ -1,0 +1,71 @@
+body {
+
+
+    background-image: url('img/fundoestrelado.gif');
+    cursor: crosshair;
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    overflow: hidden;
+
+
+    background-color: rgb(0, 0, 22);
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    font-family: system-ui, Segoe UI, Roboto, Arial;
+
+
+
+}
+
+h1 {
+    margin-top: 15%;
+    color: white;
+    font-size: 100pt;
+    margin-bottom: 1%;
+}
+
+h2 {
+    color: white;
+    font-size: 20pt;
+    margin-bottom: 4%;
+}
+
+
+#play {
+    width: 100px;
+    height: 40px;
+    background-color: blue;
+    color: white;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    border-radius: 10px;
+    margin: 10px;
+    cursor: crosshair;
+
+}
+
+a {
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    text-decoration: none;
+}
+
+#play:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 24px rgba(73, 208, 255, 0.4);
+}
+
+
+#logo {
+    height: 5%;
+    width: 5%;
+    float: left;
+    margin-bottom: 5%;
+    background-color: black;
+    border-radius: 10px;
+}

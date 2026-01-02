@@ -1,0 +1,98 @@
+
+
+
+body {
+    background-image: url('img/fundoestrelado.gif');
+     cursor:crosshair;
+}
+
+
+#blocos {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 10%;
+
+}
+
+.blocomenor {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 200px;
+    height: 200px;
+    margin: 15px;
+    background-color: black;
+    border: 5px solid white;
+    border-radius: 20px;
+    box-shadow: 0 6px 24px rgba(73, 208, 255, 0.4);
+     cursor:crosshair;
+
+}
+
+#blocomaior {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 300px;
+    height: 300px;
+    margin: 15px;
+    background-color: black;
+    border: 5px solid white;
+    border-radius: 20px;
+    box-shadow: 0 6px 24px rgba(73, 208, 255, 0.4);
+     cursor:crosshair;
+}
+
+.blocomenor:hover {
+    border: 5px solid rgb(3, 0, 102);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 24px white;
+  
+
+}
+
+#blocomaior:hover {
+    border: 5px solid rgb(3, 0, 102);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 24px white;
+
+}
+
+#nave2 {
+    width: 250px;
+    height: 250px;
+}
+
+#nave3 {
+    width: 120px;
+    height: 120px;
+}
+
+#nave1 {
+    width: 150px;
+    height: 150px;
+}
+
+h1 {
+    margin-bottom: 1%;
+    font-size: 50pt;
+    color: whitesmoke;
+    text-align: center;
+    font-family: system-ui, Segoe UI, Roboto, Arial;
+}
+
+h2 {
+    margin-bottom: 1%;
+    font-size: 30pt;
+    color: whitesmoke;
+    text-align: center;
+    font-family: system-ui, Segoe UI, Roboto, Arial;
+}
+
+
+svg:hover{
+    transform: scale(1.1);
+}
+
+

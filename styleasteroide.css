@@ -1,0 +1,128 @@
+
+
+
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #1a1a2e;
+    color: white;
+    overflow: hidden;
+     background: url('img/descarregar\ \(4\).gif') repeat;
+  background-size: cover;
+  z-index: -1;
+   cursor: crosshair;
+}
+
+#game-container {
+    width: 100vw;
+    height: 100vh;
+    position: relative;
+    user-select: none;
+}
+
+.game-screen {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background-color: rgba(0, 0, 0, 0.8);
+    z-index: 10;
+}
+
+.game-screen.active {
+    display: flex;
+}
+
+#start-screen h1, #end-screen h2 {
+    color: #4CAF50;
+}
+
+#start-button, #restart-button {
+    padding: 15px 30px;
+    font-size: 1.2em;
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+    background-color: #4CAF50;
+    color: white;
+    transition: background-color 0.3s;
+    margin-top: 20px;
+}
+
+#start-button:hover, #restart-button:hover {
+    background-color: #45a049;
+}
+
+#info-bar {
+    position: absolute;
+    top: 10px;
+    width: 98%;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    font-size: 1.5em;
+    z-index: 5;
+}
+
+#asteroids-area {
+    width: 100%;
+    height: 100%;
+    position: relative;
+}
+
+
+
+
+
+.destroyed {
+    transform: scale(0);
+    opacity: 0;
+    transition: transform 0.2s, opacity 0.2s;
+}
+
+#agradecimentos{
+    width: 150px;
+    height: 50px;
+    background-color: blue;
+    border-radius: 20px;
+    margin: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+
+#asteroids-area{
+    width: 100%;
+    height: 100%;
+    position: relative;
+}
+
+.asteroid{
+    position: absolute;
+    width: 50px;
+    height: 50px;
+  
+    background-image: url(img/meteor.png);
+    background-size: cover;
+    background-color: transparent;
+ 
+    cursor:crosshair;
+    transition: transform 0.1s;
+    z-index: 1;
+}
+
+.asteroid:hover{
+    border-radius: 100px;
+    background-color: red;
+     box-shadow: 0 6px 24px red;
+ 
+}

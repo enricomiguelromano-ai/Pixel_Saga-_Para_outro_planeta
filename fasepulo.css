@@ -1,0 +1,177 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+body{
+    background-color: #1a1a2e; /* Fundo escuro e mais interessante */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+     cursor: crosshair;
+}
+
+/* ------------------------------------- */
+/* Estilos do Game Board e Design Geral */
+/* ------------------------------------- */
+
+.game-board {
+    width: 90%;
+    max-width: 1200px;
+    height: 40vw;
+    min-height: 450px;
+    
+    /* Melhorias de Design */
+    border: 5px solid #ff416c; /* Borda chamativa */
+    border-bottom: 25px solid #4a4a5c; /* Solo mais robusto */
+    border-radius: 10px;
+    box-shadow: 0 0 30px rgba(255, 65, 108, 0.5); /* Sombra neon */
+    
+    position: relative;
+    overflow: hidden;
+    /* Gradiente noturno com efeito de névoa */
+    background: linear-gradient(to top, #1c1c3f 0%, #03001a 80%); 
+    
+    display: none;
+}
+
+.game-board.active {
+    display: block;
+}
+
+/* Estilo do Placar */
+.score {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    color: white;
+    font-size: 1.8em;
+    font-weight: bold;
+    z-index: 5;
+    background-color: rgba(0, 0, 0, 0.4);
+    padding: 10px 15px;
+    border-radius: 5px;
+    border: 1px solid #ff416c;
+}
+
+/* Estilos do Carro */
+.car{
+    height: 270px;
+    margin-left: 45px;
+    position: absolute;
+    bottom: -60px;
+    width: 250px;
+}
+
+/* Estilos do Player */
+.player{
+    width: 120px;
+    height: 100px;
+    position: absolute;
+    margin-left: 40px;
+    bottom: 0px; 
+    transition: bottom 500ms ease-out; /* Adiciona transição suave (opcional, mas fica bom) */
+}
+
+/* Classe de Animação de Pulo */
+.jump{
+    animation: jump 500ms ease-out;
+}
+
+/* Animação do Carro */
+@keyframes car-animation {
+    from{
+        right: -80px;
+    }
+
+    to{
+        right: 100%;
+    }
+}
+
+/* Animação de Pulo */
+@keyframes jump{
+    0%{
+        bottom: 0;
+    }
+
+    40%, 60%{ 
+        bottom: 250px;
+    }
+
+    100%{
+        bottom: 0;
+    }
+}
+
+/* ------------------------------------- */
+/* Estilos das Telas de Jogo (Start/Game Over/Win) */
+/* ------------------------------------- */
+
+.game-screen {
+    position: fixed; /* Usa fixed para cobrir toda a viewport */
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.95);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+    z-index: 10;
+    
+    visibility: hidden;
+    opacity: 0;
+    transition: opacity 0.5s ease, visibility 0.5s ease;
+}
+
+.game-screen.active {
+    visibility: visible;
+    opacity: 1;
+}
+
+.game-screen h1 {
+    margin-bottom: 30px;
+    font-size: 3em;
+    text-shadow: 0 0 10px rgba(255, 255, 255, 0.7);
+}
+
+.game-over-screen h1 {
+    color: #F44336; /* Vermelho forte para Game Over */
+}
+
+.win-screen h1 {
+    color: #4CAF50; /* Verde forte para Vitoria */
+    font-size: 3.5em;
+}
+
+button, #nextPhaseButton {
+    margin-top: 20px;
+    padding: 12px 25px;
+    font-size: 1.5em;
+    cursor: pointer;
+    border: none;
+    border-radius: 50px; /* Botões mais arredondados */
+    background-color: #008CBA;
+    color: white;
+    text-decoration: none; /* Remove sublinhado do link */
+    transition: background-color 0.3s, transform 0.1s;
+}
+
+button:hover, #nextPhaseButton:hover {
+    background-color: #005f7a;
+    transform: scale(1.05);
+}
+
+.chegou{
+    width: 250px;
+    height: 300px;
+    border: solid 2px white;
+}

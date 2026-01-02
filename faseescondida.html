@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pixel Saga - fase 2</title>
+    <link rel="stylesheet" href="faseescondida.css">
+</head>
+<body>
+
+    <div class="screen-overlay" id="startScreen">
+        <div class="screen-card">
+            <h1>Pixel Saga</h1>
+            <h2>Fase 2</h2>
+            <h3>Mate os inimigos até o nível 7 para conseguir o fragmento da vida</h3>
+            <p>Mate inimigos, ganhe XP e escolha buffs poderosos a cada 2 níveis para se tornar mais forte!</p>
+            <button class="start-btn" id="start-btn">JOGAR</button>
+            <div class="controls-info">
+                Controles: <kbd>A</kbd>/<kbd>D</kbd> mover • <kbd>W</kbd>/<kbd>Espaço</kbd> pular • <kbd>J</kbd>
+                atacar
+            </div>
+        </div>
+    </div>
+
+    <div class="screen-overlay" id="gameOverScreen" style="display:none">
+        <div class="screen-card">
+            <h1>GAME OVER</h1>
+            <p id="gameOverStats">Você alcançou o nível 1 com 0 abates.</p>
+            <button class="restart-btn" id="restartBtn">JOGAR NOVAMENTE</button>
+        </div>
+    </div>
+
+    <div id="winScreen" class="screen-overlay" style="display: none;">
+        <div class="screen-card">
+            <h1>Parabéns! Você completou o jogo!</h1>
+            <p id="winStats">Você alcançou o Nível 11.</p>
+            <button class="start-btn" id="nextPageBtn">Fase Bonus</button>
+        </div>
+    </div>
+
+    <div class="wrap">
+        <div class="topbar">
+            <a href="home.html">
+                <p><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px"
+                        style="background-color: white; border-radius: 100px;" fill="#1f1f1f">
+                        <path
+                            d="M240-200h120v-240h240v240h120v-360L480-740 240-560v360Zm-80 80v-480l320-240 320 240v480H520v-240h-80v240H160Zm320-350Z" />
+                    </svg></p>
+            </a>
+            <div class="pill legend">Controles: <kbd>A</kbd>/<kbd>D</kbd> ou <kbd>←</kbd>/<kbd>→</kbd> mover ·
+                <kbd>W</kbd>/<kbd>↑</kbd>/<kbd>Espaço</kbd> pular · <kbd>J</kbd> atacar · <kbd>P</kbd> pausar
+            </div>
+
+            <div class="pill legend">Mate inimigos → ganhe XP → a cada 2 níveis escolha 1 de 3 buffs</div>
+        </div>
+
+        <div style="position:relative">
+            <canvas id="game" width="960" height="540"></canvas>
+
+            <div class="hud" aria-hidden="true">
+                <div class="bar hp">
+                    <div id="hpFill" class="fill" style="background:linear-gradient(90deg,#ff6b6b,#ff4757);width:100%">
+                    </div>
+                </div>
+
+                <div class="bar xp" style="top:40px">
+                    <div id="xpFill" class="fill" style="background:linear-gradient(90deg,#49d0ff,#7dfc8a);width:0%">
+                    </div>
+                </div>
+
+                <div class="readout" id="readout">HP 100/100 · Nível 1 (0/100 XP)</div>
+
+                <div class="right-info" id="rightInfo">0 inimigos vivos · Tempo 0s</div>
+            </div>
+        </div>
+
+        <div class="overlay" id="buffOverlay">
+            <div class="card">
+                <h2>Escolha um aprimoramento</h2>
+                <div class="grid" id="buffGrid"></div>
+                <div class="controls">Dica: buffs podem se acumular. Alguns exemplos — Vida Máx, Dano, Alcance,
+                    Velocidade, Regeneração, Roubo de Vida, Redução de Recarga.</div>
+                <div class="footer">Aparece a cada 2 níveis. O jogo fica pausado até você escolher.</div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/faseescondida.js"></script>
+</body>
+</html>
